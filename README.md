@@ -16,6 +16,7 @@ The purpose of this repository is intended to give an overview and cover the int
     - [Journal of Marketing Research](https://journals.sagepub.com/home/mrj)
     - [Journal of Consumer Research](https://academic.oup.com/jcr)
     - [Journal of the Academy of Marketing Science](https://www.springer.com/journal/11747)
+    - [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Table of Contents
 Papers in top journals often make contributions across many topics so I classified them according to their key contributions. 
